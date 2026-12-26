@@ -1,0 +1,15 @@
+n=4 tau(witness)=2 EGTupper=2 exact=yes match=True
+n=5 tau(witness)=3 EGTupper=3 exact=yes match=True
+n=6 tau(witness)=3 EGTupper=3 exact=yes match=True
+n=7 tau(witness)=4 EGTupper=4 exact=yes match=True
+n=8 tau(witness)=5 EGTupper=5 exact=yes match=True
+n=9 tau(witness)=5 EGTupper=6 exact=no match=True
+n=10 tau(witness)=6 EGTupper=6 exact=yes match=True
+n=11 tau(witness)=7 EGTupper=7 exact=yes match=True
+n=12 tau(witness)=8 EGTupper=8 exact=yes match=True
+n=13 tau(witness)=9 EGTupper=9 exact=yes match=True
+brute all graphs n=4: T=2 table=2 match=True
+brute all graphs n=5: T=3 table=3 match=True
+brute all graphs n=6: T=3 table=3 match=True
+negative control detected: True
+PASS
