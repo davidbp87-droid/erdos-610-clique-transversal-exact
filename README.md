@@ -71,3 +71,13 @@ Author / submitter: David Balsa <davidbp87@gmail.com>. Publication
 consent: yes. Produced with AI assistance, Muse (Meta) Spark 1.3.
 David Balsa authorized this work and did not personally check the
 mathematics. Not peer reviewed.
+
+## Reviewer note (2026-12-27)
+
+The Erdős Problem a Day reviewer confirmed our table and reported
+that an exhaustive enumeration settles the entry we left open:
+T(9) = 5, so T(4) to T(13) can be stated with no gap, citing the
+Erdős–Gallai–Tuza bound for n = 11 to 13. T(9) = 5 is the reviewer's
+value, cited here only: we have not independently verified it (no
+nauty/geng available in our environment), so our claimed results
+remain T(9) in [5,6] with the other rows exact as above.
